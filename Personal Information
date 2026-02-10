@@ -1,0 +1,7 @@
+#include <iostream>
+using namespace std;
+int main ( )
+//This block will display personal information.
+{
+    cout << "Jane Doe\n123 Main St, City, State, 123456\n111-222-3334\nEngineering Major";
+}
